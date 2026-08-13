@@ -8,7 +8,12 @@ namespace ICTInnovations\CrmConnectors\Support;
  */
 class FileTokenStore implements TokenStore
 {
-    public function __construct(private string $path) {}
+    private string $path;
+
+    public function __construct(string $path)
+    {
+        $this->path = $path;
+    }
 
     public function get(string $scope, string $key): ?string
     {
