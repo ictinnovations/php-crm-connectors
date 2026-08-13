@@ -1,6 +1,6 @@
 {
     "name": "ictinnovations/php-crm-connectors",
-    "description": "Framework-agnostic PHP library of 21 CRM writeback connectors (Zoho, Pipedrive, Salesforce, HubSpot-style, Dynamics 365, SugarCRM, SuiteCRM, Freshsales, Copper, Capsule and more) behind one contract.",
+    "description": "Framework-agnostic PHP library of 21 CRM writeback connectors (Zoho, Pipedrive, Salesforce, Dynamics 365, SugarCRM, SuiteCRM, Freshsales, Copper, Capsule and more) behind one contract.",
     "type": "library",
     "keywords": ["crm", "integration", "connector", "zoho", "pipedrive", "salesforce", "dynamics365", "sugarcrm", "freshsales", "api", "contacts"],
     "homepage": "https://github.com/ictinnovations/php-crm-connectors",
