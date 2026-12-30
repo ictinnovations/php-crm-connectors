@@ -1,5 +1,7 @@
 # php-crm-connectors
 
+**Developed by [ICT Innovations](https://ictinnovations.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=php-crm-connectors)** · [All our open source projects](https://ictinnovations.com/projects/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=php-crm-connectors)
+
 **One contract, 21 CRM connectors.** A framework-agnostic PHP library for pushing contacts and call/campaign outcomes into the CRMs your customers actually use — Zoho, Pipedrive, Salesforce, Dynamics 365, SugarCRM, SuiteCRM, Freshsales, Copper, Capsule, ActiveCampaign, Close, Keap, Zendesk Sell, Monday, Streak, Vtiger, Apptivo, Agile, Creatio, Less Annoying, and YetiForce.
 
 [![CI](https://github.com/ictinnovations/php-crm-connectors/actions/workflows/ci.yml/badge.svg)](https://github.com/ictinnovations/php-crm-connectors/actions)
